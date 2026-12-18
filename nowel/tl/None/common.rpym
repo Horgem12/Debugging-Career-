@@ -1,0 +1,1591 @@
+﻿
+translate None strings:
+
+    # renpy/common/000statements.rpy:28
+    old "Click to play the video."
+    new "Кликните, чтобы воспроизвести видео."
+
+    # renpy/common/00accessibility.rpy:28
+    old "Self-voicing disabled."
+    new "Синтезатор речи отключён."
+
+    # renpy/common/00accessibility.rpy:29
+    old "Clipboard voicing enabled. "
+    new "Озвучка буфера обмена включена. "
+
+    # renpy/common/00accessibility.rpy:30
+    old "Self-voicing enabled. "
+    new "Синтезатор речи включён. "
+
+    # renpy/common/00accessibility.rpy:32
+    old "bar"
+    new "Полоса настройки"
+
+    # renpy/common/00accessibility.rpy:33
+    old "selected"
+    new "На данный момент выбрано"
+
+    # renpy/common/00accessibility.rpy:34
+    old "viewport"
+    new "порт просмотра"
+
+    # renpy/common/00accessibility.rpy:35
+    old "horizontal scroll"
+    new "горизонтальная полоса прокрутки"
+
+    # renpy/common/00accessibility.rpy:36
+    old "vertical scroll"
+    new "вертикальная полоса прокрутки"
+
+    # renpy/common/00accessibility.rpy:37
+    old "activate"
+    new "элемент активирован"
+
+    # renpy/common/00accessibility.rpy:38
+    old "deactivate"
+    new "элемент деактивирован"
+
+    # renpy/common/00accessibility.rpy:39
+    old "increase"
+    new "больше"
+
+    # renpy/common/00accessibility.rpy:40
+    old "decrease"
+    new "меньше"
+
+    # renpy/common/00accessibility.rpy:134
+    old "Self-Voicing"
+    new "Озвучка через синтезатор речи"
+
+    # renpy/common/00accessibility.rpy:137
+    old "Self-voicing support is limited when using a touch screen."
+    new "Поддержка синтезатора речи ограничена при использовании сенсорного экрана."
+
+    # renpy/common/00accessibility.rpy:139
+    old "Off"
+    new "Выключить"
+
+    # renpy/common/00accessibility.rpy:143
+    old "Screen Reader"
+    new "Screen Reader"
+
+    # renpy/common/00accessibility.rpy:147
+    old "Text-to-speech"
+    new "Преобразование текста в речь"
+
+    # renpy/common/00accessibility.rpy:151
+    old "Clipboard"
+    new "Из буфера обмена"
+
+    # renpy/common/00accessibility.rpy:155
+    old "Debug"
+    new "Отладочный"
+
+    # renpy/common/00accessibility.rpy:159
+    old "Voice Volume"
+    new "Громкость голоса"
+
+    # renpy/common/00accessibility.rpy:167
+    old "Reset"
+    new "Сбросить"
+
+    # renpy/common/00accessibility.rpy:171
+    old "Self-Voicing Volume Drop"
+    new "Уменьшение громкости при озвучке через синтезатор речи"
+
+    # renpy/common/00accessibility.rpy:183
+    old "Self-Voicing Speed"
+    new "Self-Voicing Speed"
+
+    # renpy/common/00accessibility.rpy:195
+    old "Mono Audio"
+    new "Моно аудио"
+
+    # renpy/common/00accessibility.rpy:197
+    old "Enable"
+    new "Включено"
+
+    # renpy/common/00accessibility.rpy:201
+    old "Disable"
+    new "Отключено"
+
+    # renpy/common/00accessibility.rpy:205
+    old "Self-Voicing Voice"
+    new "Self-Voicing Voice"
+
+    # renpy/common/00accessibility.rpy:207
+    old "Default"
+    new "По умолчанию"
+
+    # renpy/common/00accessibility.rpy:224
+    old "Font Override"
+    new "Переопределение шрифта"
+
+    # renpy/common/00accessibility.rpy:230
+    old "DejaVu Sans"
+    new "DejaVu Sans"
+
+    # renpy/common/00accessibility.rpy:234
+    old "Opendyslexic"
+    new "Opendyslexic"
+
+    # renpy/common/00accessibility.rpy:238
+    old "High Contrast Text"
+    new "Высококонтрастный текст"
+
+    # renpy/common/00accessibility.rpy:250
+    old "Text Size Scaling"
+    new "Масштабирование размера текста"
+
+    # renpy/common/00accessibility.rpy:261
+    old "Line Spacing Scaling"
+    new "Масштабирование межстрочного интервала"
+
+    # renpy/common/00accessibility.rpy:272
+    old "Kerning"
+    new "Кёрнинг"
+
+    # renpy/common/00accessibility.rpy:293
+    old "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars. Press R to reset self-voicing settings to their default values and enable self-voicing."
+    new "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars. Press R to reset self-voicing settings to their default values and enable self-voicing."
+
+    # renpy/common/00accessibility.rpy:307
+    old "Self-Voicing and Audio"
+    new "Синтезатор речи и звук"
+
+    # renpy/common/00accessibility.rpy:311
+    old "Text"
+    new "Текст"
+
+    # renpy/common/00accessibility.rpy:315
+    old "Return"
+    new "Вернуться"
+
+    # renpy/common/00accessibility.rpy:335
+    old "Press R to reset all self-voicing settings to their default values, and enable self-voicing."
+    new "Press R to reset all self-voicing settings to their default values, and enable self-voicing."
+
+    # renpy/common/00accessibility.rpy:337
+    old "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
+    new "Параметры этого меню предназначены для увеличения доступности. Они могут работать не со всеми играми, а некоторые комбинации опций могут сделать игру отображаемой некорректно. Это не проблема с игрой или движком. Для достижения наилучших результатов при изменении шрифтов старайтесь сохранять размер текста таким, каким он был изначально."
+
+    # renpy/common/00accessibility.rpy:342
+    old "Self-voicing settings reset."
+    new "Self-voicing settings reset."
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Monday"
+    new "{#weekday}Понедельник"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Tuesday"
+    new "{#weekday}Вторник"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Wednesday"
+    new "{#weekday}Среда"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Thursday"
+    new "{#weekday}Четверг"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Friday"
+    new "{#weekday}Пятница"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Saturday"
+    new "{#weekday}Суббота"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Sunday"
+    new "{#weekday}Воскресенье"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Mon"
+    new "{#weekday_short}Пн"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Tue"
+    new "{#weekday_short}Вт"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Wed"
+    new "{#weekday_short}Ср"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Thu"
+    new "{#weekday_short}Чт"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Fri"
+    new "{#weekday_short}Пт"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Sat"
+    new "{#weekday_short}Сб"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Sun"
+    new "{#weekday_short}Вс"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}January"
+    new "{#month}января"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}February"
+    new "{#month}февраля"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}March"
+    new "{#month}марта"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}April"
+    new "{#month}апреля"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}May"
+    new "{#month}мая"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}June"
+    new "{#month}июня"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}July"
+    new "{#month}июля"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}August"
+    new "{#month}августа"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}September"
+    new "{#month}сентября"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}October"
+    new "{#month}октября"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}November"
+    new "{#month}ноября"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}December"
+    new "{#month}декабря"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jan"
+    new "{#month_short}Янв"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Feb"
+    new "{#month_short}Фев"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Mar"
+    new "{#month_short}Мар"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Apr"
+    new "{#month_short}Апр"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}May"
+    new "{#month_short}Мая"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jun"
+    new "{#month_short}Июн"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jul"
+    new "{#month_short}Июл"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Aug"
+    new "{#month_short}Авг"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Sep"
+    new "{#month_short}Сен"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Oct"
+    new "{#month_short}Окт"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Nov"
+    new "{#month_short}Ноя"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Dec"
+    new "{#month_short}Дек"
+
+    # renpy/common/00action_file.rpy:258
+    old "%b %d, %H:%M"
+    new "%d %b, %H:%M"
+
+    # renpy/common/00action_file.rpy:395
+    old "Save slot %s: [text]"
+    new "Слот сохранения %s: [text]"
+
+    # renpy/common/00action_file.rpy:481
+    old "Load slot %s: [text]"
+    new "Слот загрузки %s: [text]"
+
+    # renpy/common/00action_file.rpy:534
+    old "Delete slot [text]"
+    new "Удалить слот [text]"
+
+    # renpy/common/00action_file.rpy:613
+    old "File page auto"
+    new "Автосохранения"
+
+    # renpy/common/00action_file.rpy:615
+    old "File page quick"
+    new "Быстрые сохранения"
+
+    # renpy/common/00action_file.rpy:617
+    old "File page [text]"
+    new "Страница сохранений [text]"
+
+    # renpy/common/00action_file.rpy:675
+    old "Page {}"
+    new "{} страница"
+
+    # renpy/common/00action_file.rpy:675
+    old "Automatic saves"
+    new "Автосохранения"
+
+    # renpy/common/00action_file.rpy:675
+    old "Quick saves"
+    new "Быстрые сохранения"
+
+    # renpy/common/00action_file.rpy:816
+    old "Next file page."
+    new "Следующая страница сохранений"
+
+    # renpy/common/00action_file.rpy:888
+    old "Previous file page."
+    new "Предыдущая страница сохранений"
+
+    # renpy/common/00action_file.rpy:949
+    old "Quick save complete."
+    new "Быстрое сохранение завершено."
+
+    # renpy/common/00action_file.rpy:964
+    old "Quick save."
+    new "Быстрое сохранение"
+
+    # renpy/common/00action_file.rpy:983
+    old "Quick load."
+    new "Быстрая загрузка"
+
+    # renpy/common/00action_other.rpy:420
+    old "Language [text]"
+    new "Язык [text]"
+
+    # renpy/common/00action_other.rpy:832
+    old "Open [text] directory."
+    new "Открыть папку [text]."
+
+    # renpy/common/00director.rpy:712
+    old "The interactive director is not enabled here."
+    new "Интерактивный директор недоступен."
+
+    # renpy/common/00director.rpy:1512
+    old "⬆"
+    new "⬆"
+
+    # renpy/common/00director.rpy:1518
+    old "⬇"
+    new "⬇"
+
+    # renpy/common/00director.rpy:1582
+    old "Done"
+    new "Принять"
+
+    # renpy/common/00director.rpy:1592
+    old "(statement)"
+    new "(оператор)"
+
+    # renpy/common/00director.rpy:1593
+    old "(tag)"
+    new "(тег)"
+
+    # renpy/common/00director.rpy:1594
+    old "(attributes)"
+    new "(аттрибуты)"
+
+    # renpy/common/00director.rpy:1595
+    old "(transform)"
+    new "(трансформация)"
+
+    # renpy/common/00director.rpy:1620
+    old "(transition)"
+    new "(переход)"
+
+    # renpy/common/00director.rpy:1632
+    old "(channel)"
+    new "(канал)"
+
+    # renpy/common/00director.rpy:1633
+    old "(filename)"
+    new "(имя файла)"
+
+    # renpy/common/00director.rpy:1662
+    old "Change"
+    new "Изменить"
+
+    # renpy/common/00director.rpy:1664
+    old "Add"
+    new "Добавить"
+
+    # renpy/common/00director.rpy:1667
+    old "Cancel"
+    new "Отмена"
+
+    # renpy/common/00director.rpy:1670
+    old "Remove"
+    new "Удалить"
+
+    # renpy/common/00director.rpy:1705
+    old "Statement:"
+    new "Операторы:"
+
+    # renpy/common/00director.rpy:1726
+    old "Tag:"
+    new "Теги:"
+
+    # renpy/common/00director.rpy:1742
+    old "Attributes:"
+    new "Аттрибуты:"
+
+    # renpy/common/00director.rpy:1753
+    old "Click to toggle attribute, right click to toggle negative attribute."
+    new "Щёлкните, чтобы переключить атрибут. Щёлкните правой кнопкой, чтобы переключить отрицательный атрибут."
+
+    # renpy/common/00director.rpy:1765
+    old "Transforms:"
+    new "Трансформации:"
+
+    # renpy/common/00director.rpy:1776
+    old "Click to set transform, right click to add to transform list."
+    new "Щёлкните, чтобы установить трансформацию. Щёлкните правой кнопкой, чтобы добавить в список трансформаций."
+
+    # renpy/common/00director.rpy:1777
+    old "Customize director.transforms to add more transforms."
+    new "Измените director.transforms, чтобы добавить больше трансформаций."
+
+    # renpy/common/00director.rpy:1789
+    old "Behind:"
+    new "Позади:"
+
+    # renpy/common/00director.rpy:1800
+    old "Click to set, right click to add to behind list."
+    new "Щёлкните, чтобы установить. Щёлкните правой кнопкой, чтобы добавить в список позади."
+
+    # renpy/common/00director.rpy:1812
+    old "Transition:"
+    new "Переходы:"
+
+    # renpy/common/00director.rpy:1822
+    old "Click to set."
+    new "Нажмите, чтобы установить."
+
+    # renpy/common/00director.rpy:1823
+    old "Customize director.transitions to add more transitions."
+    new "Измените director.transitions, чтобы добавить больше переходов."
+
+    # renpy/common/00director.rpy:1835
+    old "Channel:"
+    new "Каналы:"
+
+    # renpy/common/00director.rpy:1846
+    old "Customize director.audio_channels to add more channels."
+    new "Измените director.audio_channels, чтобы добавить больше каналов."
+
+    # renpy/common/00director.rpy:1858
+    old "Audio Filename:"
+    new "Имя файла:"
+
+    # renpy/common/00gui.rpy:448
+    old "Are you sure?"
+    new "Вы уверены?"
+
+    # renpy/common/00gui.rpy:449
+    old "Are you sure you want to delete this save?"
+    new "Вы уверены, что хотите удалить это сохранение?"
+
+    # renpy/common/00gui.rpy:450
+    old "Are you sure you want to overwrite your save?"
+    new "Вы уверены, что хотите перезаписать ваше сохранение?"
+
+    # renpy/common/00gui.rpy:451
+    old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
+    new "Загрузка игры приведёт к потере несохранённого прогресса.\nВы уверены, что хотите это сделать?"
+
+    # renpy/common/00gui.rpy:452
+    old "Are you sure you want to quit?"
+    new "Вы уверены, что хотите выйти?"
+
+    # renpy/common/00gui.rpy:453
+    old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
+    new "Вы уверены, что хотите вернуться в главное меню?\nЭто приведёт к потере несохранённого прогресса."
+
+    # renpy/common/00gui.rpy:454
+    old "Are you sure you want to continue where you left off?"
+    new "Вы уверены, что хотите продолжить с того места, на котором остановились?"
+
+    # renpy/common/00gui.rpy:455
+    old "Are you sure you want to end the replay?"
+    new "Вы уверены, что хотите завершить повтор?"
+
+    # renpy/common/00gui.rpy:456
+    old "Are you sure you want to begin skipping?"
+    new "Вы уверены, что хотите начать пропуск?"
+
+    # renpy/common/00gui.rpy:457
+    old "Are you sure you want to skip to the next choice?"
+    new "Вы точно хотите пропустить всё до следующего выбора?"
+
+    # renpy/common/00gui.rpy:458
+    old "Are you sure you want to skip unseen dialogue to the next choice?"
+    new "Вы уверены, что хотите пропустить непрочитанные диалоги до следующего выбора?"
+
+    # renpy/common/00gui.rpy:459
+    old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
+    new "Это сохранение было создано на другом устройстве. Злонамеренно созданные файлы сохранения могут нанести вред вашему компьютеру. Доверяете ли вы создателю этого сохранения и всем тем, кто мог изменить файл?"
+
+    # renpy/common/00gui.rpy:460
+    old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
+    new "Доверяете ли вы устройству, на котором было создано сохранение? Вы должны выбрать \"Да\", только если вы являетесь единственным пользователем устройства."
+
+    # renpy/common/00keymap.rpy:340
+    old "Failed to save screenshot as %s."
+    new "Не удалось сохранить скриншот как %s."
+
+    # renpy/common/00keymap.rpy:369
+    old "Saved screenshot as %s."
+    new "Скриншот сохранён как %s."
+
+    # renpy/common/00keymap.rpy:372
+    old " Copied screenshot to clipboard."
+    new " Copied screenshot to clipboard."
+
+    # renpy/common/00library.rpy:261
+    old "Skip Mode"
+    new "Режим пропуска"
+
+    # renpy/common/00library.rpy:326
+    old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
+    new "Эта программа содержит свободное и открытое программное обеспечение под несколькими лицензиями, включая лицензию MIT и GNU Lesser General Public. Полный список лицензий, включая ссылки на полный исходный код, можно найти {a=https://www.renpy.org/l/license}здесь{/a}."
+
+    # renpy/common/00preferences.rpy:303
+    old "display"
+    new "режим экрана"
+
+    # renpy/common/00preferences.rpy:323
+    old "transitions"
+    new "переходы"
+
+    # renpy/common/00preferences.rpy:332
+    old "skip transitions"
+    new "пропускать переходы"
+
+    # renpy/common/00preferences.rpy:334
+    old "video sprites"
+    new "видео-спрайты"
+
+    # renpy/common/00preferences.rpy:343
+    old "show empty window"
+    new "показывать пустое окно диалога"
+
+    # renpy/common/00preferences.rpy:352
+    old "text speed"
+    new "скорость текста"
+
+    # renpy/common/00preferences.rpy:360
+    old "joystick"
+    new "джойстик"
+
+    # renpy/common/00preferences.rpy:360
+    old "joystick..."
+    new "джойстик..."
+
+    # renpy/common/00preferences.rpy:367
+    old "skip"
+    new "пропускать"
+
+    # renpy/common/00preferences.rpy:370
+    old "skip unseen [text]"
+    new "пропускать весь [text]"
+
+    # renpy/common/00preferences.rpy:375
+    old "skip unseen text"
+    new "пропускать весь текст"
+
+    # renpy/common/00preferences.rpy:377
+    old "begin skipping"
+    new "начать пропуск"
+
+    # renpy/common/00preferences.rpy:381
+    old "after choices"
+    new "после выборов"
+
+    # renpy/common/00preferences.rpy:388
+    old "skip after choices"
+    new "пропускать после выборов"
+
+    # renpy/common/00preferences.rpy:390
+    old "auto-forward time"
+    new "скорость авточтения"
+
+    # renpy/common/00preferences.rpy:404
+    old "auto-forward"
+    new "авточтение"
+
+    # renpy/common/00preferences.rpy:411
+    old "Auto forward"
+    new "Авточтение"
+
+    # renpy/common/00preferences.rpy:414
+    old "auto-forward after click"
+    new "продолжать авточтение после клика"
+
+    # renpy/common/00preferences.rpy:423
+    old "automatic move"
+    new "автоматически передвигать мышь к кнопке"
+
+    # renpy/common/00preferences.rpy:432
+    old "wait for voice"
+    new "ждать голос"
+
+    # renpy/common/00preferences.rpy:441
+    old "voice sustain"
+    new "не останавливать голос"
+
+    # renpy/common/00preferences.rpy:450
+    old "self voicing"
+    new "озвучка через синтезатор речи"
+
+    # renpy/common/00preferences.rpy:453
+    old "self voicing enable"
+    new "включить авто озвучивание"
+
+    # renpy/common/00preferences.rpy:455
+    old "self voicing disable"
+    new "отключить авто озвучивание"
+
+    # renpy/common/00preferences.rpy:459
+    old "self voicing volume drop"
+    new "уменьшение громкости при озвучке через синтезатор речи"
+
+    # renpy/common/00preferences.rpy:467
+    old "clipboard voicing"
+    new "синтез речи из буфера обмена"
+
+    # renpy/common/00preferences.rpy:470
+    old "clipboard voicing enable"
+    new "включить озвучивание буфера обмена"
+
+    # renpy/common/00preferences.rpy:472
+    old "clipboard voicing disable"
+    new "отключить озвучивание буфера обмена"
+
+    # renpy/common/00preferences.rpy:476
+    old "screenreader voicing"
+    new "screenreader voicing"
+
+    # renpy/common/00preferences.rpy:479
+    old "screenreader voicing enable"
+    new "screenreader voicing enable"
+
+    # renpy/common/00preferences.rpy:481
+    old "screenreader voicing disable"
+    new "screenreader voicing disable"
+
+    # renpy/common/00preferences.rpy:485
+    old "debug voicing"
+    new "режим дебага синтеза речи"
+
+    # renpy/common/00preferences.rpy:488
+    old "debug voicing enable"
+    new "включить дебаг озвучивания"
+
+    # renpy/common/00preferences.rpy:490
+    old "debug voicing disable"
+    new "отключить дебаг озвучивания"
+
+    # renpy/common/00preferences.rpy:494
+    old "emphasize audio"
+    new "усилить громкость заранее заданных звуковых каналов за счёт приглушения остальных каналов"
+
+    # renpy/common/00preferences.rpy:503
+    old "rollback side"
+    new "сторона отката"
+
+    # renpy/common/00preferences.rpy:513
+    old "gl powersave"
+    new "настройка графики. Экономия энергии"
+
+    # renpy/common/00preferences.rpy:519
+    old "gl framerate"
+    new "настройка графики. Частота кадров"
+
+    # renpy/common/00preferences.rpy:522
+    old "gl tearing"
+    new "настройка графики. Разрывание кадров"
+
+    # renpy/common/00preferences.rpy:525
+    old "font transform"
+    new "замена шрифта"
+
+    # renpy/common/00preferences.rpy:528
+    old "font size"
+    new "размер шрифта"
+
+    # renpy/common/00preferences.rpy:536
+    old "font line spacing"
+    new "межстрочный интервал"
+
+    # renpy/common/00preferences.rpy:544
+    old "system cursor"
+    new "системный курсор"
+
+    # renpy/common/00preferences.rpy:553
+    old "renderer menu"
+    new "меню рендерера"
+
+    # renpy/common/00preferences.rpy:556
+    old "accessibility menu"
+    new "меню специальных возможностей"
+
+    # renpy/common/00preferences.rpy:559
+    old "high contrast text"
+    new "высококонтрастный текст"
+
+    # renpy/common/00preferences.rpy:568
+    old "audio when minimized"
+    new "звук при сворачивании окна"
+
+    # renpy/common/00preferences.rpy:577
+    old "audio when unfocused"
+    new "звук при потере фокуса"
+
+    # renpy/common/00preferences.rpy:586
+    old "web cache preload"
+    new "предварительная загрузка веб-кэша"
+
+    # renpy/common/00preferences.rpy:601
+    old "voice after game menu"
+    new "голос после меню игры"
+
+    # renpy/common/00preferences.rpy:610
+    old "restore window position"
+    new "восстановить положение окна"
+
+    # renpy/common/00preferences.rpy:619
+    old "mono audio"
+    new "моно аудио"
+
+    # renpy/common/00preferences.rpy:628
+    old "font kerning"
+    new "кёрнинг шрифта"
+
+    # renpy/common/00preferences.rpy:635
+    old "self voicing voice"
+    new "self voicing voice"
+
+    # renpy/common/00preferences.rpy:637
+    old "voice [text]"
+    new "voice [text]"
+
+    # renpy/common/00preferences.rpy:640
+    old "voice "
+    new "voice "
+
+    # renpy/common/00preferences.rpy:648
+    old "self voicing speed"
+    new "self voicing speed"
+
+    # renpy/common/00preferences.rpy:651
+    old "self-voicing speed"
+    new "self-voicing speed"
+
+    # renpy/common/00preferences.rpy:655
+    old "reset"
+    new "сбросить"
+
+    # renpy/common/00preferences.rpy:668
+    old "main volume"
+    new "общая громкость"
+
+    # renpy/common/00preferences.rpy:669
+    old "music volume"
+    new "громкость музыки"
+
+    # renpy/common/00preferences.rpy:670
+    old "sound volume"
+    new "громкость звуков"
+
+    # renpy/common/00preferences.rpy:671
+    old "voice volume"
+    new "громкость голоса"
+
+    # renpy/common/00preferences.rpy:672
+    old "mute main"
+    new "режим без звука"
+
+    # renpy/common/00preferences.rpy:673
+    old "mute music"
+    new "без музыки"
+
+    # renpy/common/00preferences.rpy:674
+    old "mute sound"
+    new "без звуков"
+
+    # renpy/common/00preferences.rpy:675
+    old "mute voice"
+    new "без голоса"
+
+    # renpy/common/00preferences.rpy:676
+    old "mute all"
+    new "режим без звука"
+
+    # renpy/common/00preferences.rpy:759
+    old "Clipboard voicing enabled. Press 'shift+C' to disable."
+    new "Озвучка буфера обмена включена. Нажмите 'shift+C', чтобы отключить её."
+
+    # renpy/common/00preferences.rpy:761
+    old "Screen reader voicing enabled. Press 'shift+V' to disable."
+    new "Screen reader voicing enabled. Press 'shift+V' to disable."
+
+    # renpy/common/00preferences.rpy:763
+    old "Self-voicing would say \"[renpy.display.tts.last]\". Press 'alt+shift+V' to disable."
+    new "Синтезатор речи должен сказать \"[renpy.display.tts.last]\". Нажмите 'alt+shift+V', чтобы отключить его."
+
+    # renpy/common/00preferences.rpy:765
+    old "Self-voicing enabled. Press 'v' to disable."
+    new "Синтезатор речи включён. Нажмите 'v', чтобы отключить его."
+
+    # renpy/common/00speechbubble.rpy:433
+    old "Speech Bubble Editor"
+    new "Редактор пузырьков речи"
+
+    # renpy/common/00speechbubble.rpy:438
+    old "(hide)"
+    new "(скрыть)"
+
+    # renpy/common/00speechbubble.rpy:449
+    old "(clear retained bubbles)"
+    new "(очистить сохранившиеся пузыри)"
+
+    # renpy/common/00sync.rpy:70
+    old "Sync downloaded."
+    new "Синхронизация загружена."
+
+    # renpy/common/00sync.rpy:189
+    old "Could not connect to the Ren'Py Sync server."
+    new "Не удалось подключиться к серверу Ren'Py Sync."
+
+    # renpy/common/00sync.rpy:191
+    old "The Ren'Py Sync server timed out."
+    new "Сервер Ren'Py Sync не ответил вовремя."
+
+    # renpy/common/00sync.rpy:193
+    old "An unknown error occurred while connecting to the Ren'Py Sync server."
+    new "При подключении к серверу Ren'Py Sync произошла неизвестная ошибка."
+
+    # renpy/common/00sync.rpy:209
+    old "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
+    new "Сервер Ren'Py Sync не имеет копии этой синхронизации. Возможно, Sync ID недействителен или с истёкшим временем действия."
+
+    # renpy/common/00sync.rpy:315
+    old "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
+    new "Введите созданный вами Sync ID.\nНикогда не вводите Sync ID, который вы не создавали сами."
+
+    # renpy/common/00sync.rpy:334
+    old "The sync ID is not in the correct format."
+    new "Sync ID имеет неправильный формат."
+
+    # renpy/common/00sync.rpy:359
+    old "The sync could not be decrypted."
+    new "Невозможно расшифровать синхронизацию."
+
+    # renpy/common/00sync.rpy:382
+    old "The sync belongs to a different game."
+    new "Синхронизация относится к другой игре."
+
+    # renpy/common/00sync.rpy:387
+    old "The sync contains a file with an invalid name."
+    new "Синхронизация содержит файл с недопустимым именем."
+
+    # renpy/common/00sync.rpy:440
+    old "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
+    new "Это загрузит ваши сохранения на сервер {a=https://sync.renpy.org}Ren'Py Sync{/a}.\nВы хотите продолжить?"
+
+    # renpy/common/00sync.rpy:448
+    old "Yes"
+    new "Да"
+
+    # renpy/common/00sync.rpy:449
+    old "No"
+    new "Нет"
+
+    # renpy/common/00sync.rpy:472
+    old "Enter Sync ID"
+    new "Введите Sync ID"
+
+    # renpy/common/00sync.rpy:483
+    old "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
+    new "Это позволит связаться с сервером {a=https://sync.renpy.org}Ren'Py Sync{/a}."
+
+    # renpy/common/00sync.rpy:513
+    old "Sync Success"
+    new "Синхронизация успешна"
+
+    # renpy/common/00sync.rpy:516
+    old "The Sync ID is:"
+    new "Sync ID:"
+
+    # renpy/common/00sync.rpy:522
+    old "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
+    new "Вы можете использовать этот ID для загрузки сохранения на другое устройство.\nСрок действия этой синхронизации истечёт через час.\nRen'Py Sync поддерживается {a=https://www.renpy.org/sponsors.html}спонсорами Ren'Py{/a}."
+
+    # renpy/common/00sync.rpy:526
+    old "Continue"
+    new "Продолжить"
+
+    # renpy/common/00sync.rpy:551
+    old "Sync Error"
+    new "Синхронизация не удалась"
+
+    # renpy/common/00sync.rpy:582
+    old "Sync Progress"
+    new "Sync Progress"
+
+    # renpy/common/00translation.rpy:63
+    old "Translation identifier: [identifier]"
+    new "Идентификатор перевода: [identifier]"
+
+    # renpy/common/00translation.rpy:84
+    old " translates [tl.filename]:[tl.linenumber]"
+    new " переводит [tl.filename]:[tl.linenumber]"
+
+    # renpy/common/00translation.rpy:101
+    old "\n{color=#fff}Copied to clipboard.{/color}"
+    new "\n{color=#fff}Скопировано в буфер обмена.{/color}"
+
+    # renpy/common/00iap.rpy:240
+    old "Contacting App Store\nPlease Wait..."
+    new "Связываюсь с App Store\nПожалуйста, подождите..."
+
+    # renpy/common/00updater.rpy:374
+    old "No update methods found."
+    new "Не найдено ни одного метода обновления."
+
+    # renpy/common/00updater.rpy:421
+    old "Could not download file list: "
+    new "Не удалось загрузить список файлов: "
+
+    # renpy/common/00updater.rpy:424
+    old "File list digest does not match."
+    new "Дайджест списка файлов не совпадает."
+
+    # renpy/common/00updater.rpy:574
+    old "An error is being simulated."
+    new "Симулируется ошибка."
+
+    # renpy/common/00updater.rpy:762
+    old "Either this project does not support updating, or the update status file was deleted."
+    new "Или этот проект не поддерживает обновление, или файл статуса обновления был удалён."
+
+    # renpy/common/00updater.rpy:776
+    old "This account does not have permission to perform an update."
+    new "У этого аккаунта нет прав проводить обновление."
+
+    # renpy/common/00updater.rpy:779
+    old "This account does not have permission to write the update log."
+    new "У этого аккаунта нет прав писать лог обновления."
+
+    # renpy/common/00updater.rpy:865
+    old "Could not verify update signature."
+    new "Не могу верифицировать подпись обновления."
+
+    # renpy/common/00updater.rpy:885
+    old "The update source does not support RPU updates."
+    new "The update source does not support RPU updates."
+
+    # renpy/common/00updater.rpy:1311
+    old "Updater"
+    new "Обновление"
+
+    # renpy/common/00updater.rpy:1318
+    old "An error has occurred:"
+    new "Возникла ошибка:"
+
+    # renpy/common/00updater.rpy:1320
+    old "Checking for updates."
+    new "Проверка обновлений."
+
+    # renpy/common/00updater.rpy:1322
+    old "This program is up to date."
+    new "Эта программа обновлена."
+
+    # renpy/common/00updater.rpy:1324
+    old "[u.version] is available. Do you want to install it?"
+    new "[u.version] доступна. Вы хотите её установить?"
+
+    # renpy/common/00updater.rpy:1326
+    old "Preparing to download the updates."
+    new "Подготовка к загрузке обновлений."
+
+    # renpy/common/00updater.rpy:1328
+    old "Downloading the updates."
+    new "Загрузка обновлений."
+
+    # renpy/common/00updater.rpy:1330
+    old "Unpacking the updates."
+    new "Распаковка обновлений."
+
+    # renpy/common/00updater.rpy:1332
+    old "Finishing up."
+    new "Завершаю..."
+
+    # renpy/common/00updater.rpy:1334
+    old "The updates have been installed. The program will restart."
+    new "Обновления установлены. Программа будет перезапущена."
+
+    # renpy/common/00updater.rpy:1336
+    old "The updates have been installed."
+    new "Обновления были установлены."
+
+    # renpy/common/00updater.rpy:1338
+    old "The updates were cancelled."
+    new "Обновления были отменены."
+
+    # renpy/common/00updater.rpy:1353
+    old "Proceed"
+    new "Продолжить"
+
+    # renpy/common/00updater.rpy:1369
+    old "Preparing to download the game data."
+    new "Подготовка к загрузке данных игры."
+
+    # renpy/common/00updater.rpy:1371
+    old "Downloading the game data."
+    new "Загрузка данных игры."
+
+    # renpy/common/00updater.rpy:1373
+    old "The game data has been downloaded."
+    new "Данные игры загружены."
+
+    # renpy/common/00updater.rpy:1375
+    old "An error occurred when trying to download game data:"
+    new "При попытке загрузить данные игры произошла ошибка:"
+
+    # renpy/common/00updater.rpy:1380
+    old "This game cannot be run until the game data has been downloaded."
+    new "Эту игру невозможно запустить до тех пор, пока не будут загружены данные игры."
+
+    # renpy/common/00updater.rpy:1387
+    old "Retry"
+    new "Повторить попытку"
+
+    # renpy/common/00compat.rpy:482
+    old "Fullscreen"
+    new "Полный"
+
+    # renpy/common/00gallery.rpy:676
+    old "Image [index] of [count] locked."
+    new "Изображение [index] из [count] закрыто."
+
+    # renpy/common/00gallery.rpy:696
+    old "prev"
+    new "пред"
+
+    # renpy/common/00gallery.rpy:697
+    old "next"
+    new "след"
+
+    # renpy/common/00gallery.rpy:698
+    old "slideshow"
+    new "слайд-шоу"
+
+    # renpy/common/00gallery.rpy:699
+    old "return"
+    new "вернуться"
+
+    # renpy/common/00gltest.rpy:89
+    old "Renderer"
+    new "Рендер"
+
+    # renpy/common/00gltest.rpy:91
+    old "Automatically Choose"
+    new "Выбрать автоматически"
+
+    # renpy/common/00gltest.rpy:96
+    old "Force GL2 Renderer"
+    new "Принудительный GL2 рендер"
+
+    # renpy/common/00gltest.rpy:101
+    old "Force ANGLE2 Renderer"
+    new "Принудительный ANGLE2 рендер"
+
+    # renpy/common/00gltest.rpy:106
+    old "Force GLES2 Renderer"
+    new "Принудительный GLES2 рендер"
+
+    # renpy/common/00gltest.rpy:110
+    old "Gamepad"
+    new "Геймпад"
+
+    # renpy/common/00gltest.rpy:112
+    old "Enable (No Blocklist)"
+    new "Включить (игнорировать блоклист)"
+
+    # renpy/common/00gltest.rpy:126
+    old "Calibrate"
+    new "Калибровка"
+
+    # renpy/common/00gltest.rpy:135
+    old "Powersave"
+    new "Экономия энергии"
+
+    # renpy/common/00gltest.rpy:145
+    old "Framerate"
+    new "Частота кадров"
+
+    # renpy/common/00gltest.rpy:147
+    old "Screen"
+    new "От монитора"
+
+    # renpy/common/00gltest.rpy:151
+    old "60"
+    new "60"
+
+    # renpy/common/00gltest.rpy:155
+    old "30"
+    new "30"
+
+    # renpy/common/00gltest.rpy:159
+    old "Tearing"
+    new "Разрыв кадров"
+
+    # renpy/common/00gltest.rpy:171
+    old "Changes will take effect the next time this program is run."
+    new "Изменения вступят в силу при следующем запуске программы."
+
+    # renpy/common/00gltest.rpy:178
+    old "Quit"
+    new "Выход"
+
+    # renpy/common/00gltest.rpy:207
+    old "Performance Warning"
+    new "Предупреждение о производительности"
+
+    # renpy/common/00gltest.rpy:212
+    old "This computer is using software rendering."
+    new "Этот компьютер использует программный рендеринг."
+
+    # renpy/common/00gltest.rpy:214
+    old "This game requires use of GL2 that can't be initialised."
+    new "Эта игра требует использование GL2 который не может быть инициализирован."
+
+    # renpy/common/00gltest.rpy:216
+    old "This computer has a problem displaying graphics: [problem]."
+    new "У этого компьютера проблема с отображением графики: [problem]"
+
+    # renpy/common/00gltest.rpy:220
+    old "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display."
+    new "Графические драйвера устарели или работают неверно. Это может привести к медленному или неверному отображению графики."
+
+    # renpy/common/00gltest.rpy:224
+    old "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer."
+    new "Файл {a=edit:1:log.txt}log.txt{/a} может содержать информацию, которая поможет вам определить, что не так с вашим компьютером."
+
+    # renpy/common/00gltest.rpy:229
+    old "More details on how to fix this can be found in the {a=[url]}documentation{/a}."
+    new "Больше информации о том как это может быть исправлено смотрите в {a=[url]}документации{/a}."
+
+    # renpy/common/00gltest.rpy:234
+    old "Continue, Show this warning again"
+    new "Продолжить, показывать это предупреждение снова"
+
+    # renpy/common/00gltest.rpy:238
+    old "Continue, Don't show warning again"
+    new "Продолжить, не показывать это предупреждение снова"
+
+    # renpy/common/00gltest.rpy:246
+    old "Change render options"
+    new "Изменить настройки рендера"
+
+    # renpy/common/00gamepad.rpy:33
+    old "Select Gamepad to Calibrate"
+    new "Выберите геймпад для калибровки"
+
+    # renpy/common/00gamepad.rpy:36
+    old "No Gamepads Available"
+    new "Геймпады не обнаружены"
+
+    # renpy/common/00gamepad.rpy:56
+    old "Calibrating [name] ([i]/[total])"
+    new "Калибровка [name] ([i]/[total])"
+
+    # renpy/common/00gamepad.rpy:60
+    old "Press or move the '[control!s]' [kind]."
+    new "Нажмите или сдвиньте [kind] '[control!s]'"
+
+    # renpy/common/00gamepad.rpy:70
+    old "Skip (A)"
+    new "Пропуск (A)"
+
+    # renpy/common/00gamepad.rpy:73
+    old "Back (B)"
+    new "Назад (B)"
+
+    # renpy/common/_errorhandling.rpym:764
+    old "Open"
+    new "Журнал"
+
+    # renpy/common/_errorhandling.rpym:766
+    old "Opens the traceback.txt file in a text editor."
+    new "Открыть файл traceback.txt в текстовом редакторе."
+
+    # renpy/common/_errorhandling.rpym:768
+    old "Copy BBCode"
+    new "Скопировать как BBCode"
+
+    # renpy/common/_errorhandling.rpym:770
+    old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
+    new "Копировать файл traceback.txt в буфер обмена как BBCode для форумов типа https://lemmasoft.renai.us/."
+
+    # renpy/common/_errorhandling.rpym:772
+    old "Copy Markdown"
+    new "Скопировать как Markdown"
+
+    # renpy/common/_errorhandling.rpym:774
+    old "Copies the traceback.txt file to the clipboard as Markdown for Discord."
+    new "Копировать файл traceback.txt в буфер обмена как Markdown для Discord."
+
+    # renpy/common/_errorhandling.rpym:806
+    old "An exception has occurred."
+    new "Возникло исключение."
+
+    # renpy/common/_errorhandling.rpym:835
+    old "Rollback"
+    new "Назад"
+
+    # renpy/common/_errorhandling.rpym:837
+    old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
+    new "Попытаться вернуться назад, позволяя вам сохраниться или принять другой выбор."
+
+    # renpy/common/_errorhandling.rpym:840
+    old "Ignore"
+    new "Игнорировать"
+
+    # renpy/common/_errorhandling.rpym:844
+    old "Ignores the exception, allowing you to continue."
+    new "Игнорировать это исключение, позволяя вам продолжить."
+
+    # renpy/common/_errorhandling.rpym:846
+    old "Ignores the exception, allowing you to continue. This often leads to additional errors."
+    new "Игнорировать это исключение, позволяя вам продолжить. Зачастую это ведёт к дополнительным ошибкам."
+
+    # renpy/common/_errorhandling.rpym:850
+    old "Reload"
+    new "Перезагрузить"
+
+    # renpy/common/_errorhandling.rpym:852
+    old "Reloads the game from disk, saving and restoring game state if possible."
+    new "Перезагрузить игру с диска, сохраняя и восстанавливая её состояние, если это возможно."
+
+    # renpy/common/_errorhandling.rpym:855
+    old "Console"
+    new "Консоль"
+
+    # renpy/common/_errorhandling.rpym:857
+    old "Opens a console to allow debugging the problem."
+    new "Открыть консоль, позволяющую отладить проблему."
+
+    # renpy/common/_errorhandling.rpym:870
+    old "Quits the game."
+    new "Выйти из игры."
+
+    # renpy/common/_errorhandling.rpym:892
+    old "Parsing the script failed."
+    new "Обработка сценария завершилась неудачно."
+
+    # renpy/common/_developer/developer.rpym:39
+    old "Developer Menu"
+    new "Меню разработчика"
+
+    # renpy/common/_developer/developer.rpym:44
+    old "Interactive Director (D)"
+    new "Интерактивный директор (D)"
+
+    # renpy/common/_developer/developer.rpym:46
+    old "Reload Game (Shift+R)"
+    new "Перезагрузить игру (Shift+R)"
+
+    # renpy/common/_developer/developer.rpym:48
+    old "Console (Shift+O)"
+    new "Консоль (Shift+O)"
+
+    # renpy/common/_developer/developer.rpym:50
+    old "Variable Viewer"
+    new "Просмотр переменных"
+
+    # renpy/common/_developer/developer.rpym:52
+    old "Persistent Viewer"
+    new "Просмотрщик постоянных данных"
+
+    # renpy/common/_developer/developer.rpym:54
+    old "Image Location Picker"
+    new "Выбрать позицию изображения"
+
+    # renpy/common/_developer/developer.rpym:56
+    old "Filename List"
+    new "Список файлов"
+
+    # renpy/common/_developer/developer.rpym:60
+    old "Show Image Load Log (F4)"
+    new "Показать лог загрузки изображений (F4)"
+
+    # renpy/common/_developer/developer.rpym:63
+    old "Hide Image Load Log (F4)"
+    new "Скрыть лог загрузки изображений (F4)"
+
+    # renpy/common/_developer/developer.rpym:66
+    old "Image Attributes"
+    new "Аттрибуты изображения"
+
+    # renpy/common/_developer/developer.rpym:70
+    old "Show Translation Info"
+    new "Показать информацию о переводе"
+
+    # renpy/common/_developer/developer.rpym:73
+    old "Hide Translation Info"
+    new "Скрыть информацию о переводе"
+
+    # renpy/common/_developer/developer.rpym:78
+    old "Speech Bubble Editor (Shift+B)"
+    new "Редактор пузырьков речи (Shift+B)"
+
+    # renpy/common/_developer/developer.rpym:82
+    old "Show Filename and Line"
+    new "Показывать имя файла и строку"
+
+    # renpy/common/_developer/developer.rpym:85
+    old "Hide Filename and Line"
+    new "Скрыть имя файла и строку"
+
+    # renpy/common/_developer/developer.rpym:141
+    old "Layer [l]:"
+    new "Слой [l]:"
+
+    # renpy/common/_developer/developer.rpym:144
+    old "    (transforms: [', '.join(transform_list)])"
+    new "    (трансформации: [', '.join(transform_list)])"
+
+    # renpy/common/_developer/developer.rpym:148
+    old "    [name!q] [attributes!q] (hidden)"
+    new "    [name!q] [attributes!q] (скрытый)"
+
+    # renpy/common/_developer/developer.rpym:152
+    old "    [name!q] [attributes!q]"
+    new "    [name!q] [attributes!q]"
+
+    # renpy/common/_developer/developer.rpym:205
+    old "Nothing to inspect."
+    new "Переменные не заданы."
+
+    # renpy/common/_developer/developer.rpym:216
+    old "Hide deleted"
+    new "Скрыть удалённые"
+
+    # renpy/common/_developer/developer.rpym:216
+    old "Show deleted"
+    new "Показать удалённые"
+
+    # renpy/common/_developer/developer.rpym:367
+    old "Rectangle copied to clipboard."
+    new "Координаты прямоугольника скопированы в буфер обмена."
+
+    # renpy/common/_developer/developer.rpym:370
+    old "Position copied to clipboard."
+    new "Координаты позиции скопированы в буфер обмена."
+
+    # renpy/common/_developer/developer.rpym:382
+    old "Rectangle: %r"
+    new "Прямоугольник: %r"
+
+    # renpy/common/_developer/developer.rpym:385
+    old "Mouse position: %r"
+    new "Позиция мыши: %r"
+
+    # renpy/common/_developer/developer.rpym:390
+    old "Right-click or escape to quit."
+    new "Нажмите правую кнопку мыши или ESC чтобы выйти."
+
+    # renpy/common/_developer/developer.rpym:440
+    old "Type to filter: "
+    new "Текущий фильтр: "
+
+    # renpy/common/_developer/developer.rpym:556
+    old "Textures: [tex_count] ([tex_size_mb:.1f] MB)"
+    new "Текстуры: [tex_count] ([tex_size_mb:.1f] МБ)"
+
+    # renpy/common/_developer/developer.rpym:560
+    old "Image cache: [cache_pct:.1f]% ([cache_size_mb:.1f] MB)"
+    new "Кеш изображений: [cache_pct:.1f]% ([cache_size_mb:.1f] МБ)"
+
+    # renpy/common/_developer/developer.rpym:570
+    old "✔ "
+    new "✔ "
+
+    # renpy/common/_developer/developer.rpym:573
+    old "✘ "
+    new "✘ "
+
+    # renpy/common/_developer/developer.rpym:578
+    old "\n{color=#cfc}✔ predicted image (good){/color}\n{color=#fcc}✘ unpredicted image (bad){/color}\n{color=#fff}Drag to move.{/color}"
+    new "\n{color=#cfc}✔ предсказанное изображение (хорошо){/color}\n{color=#fcc}✘ внезапное изображение (плохо){/color}\n{color=#fff}Нажмите, чтобы передвинуть.{/color}"
+
+    # renpy/common/_developer/developer.rpym:628
+    old "Click to open in editor."
+    new "Нажмите, чтобы открыть в текстовом редакторе."
+
+    # renpy/common/_developer/inspector.rpym:39
+    old "Displayable Inspector"
+    new "Инспектор элементов"
+
+    # renpy/common/_developer/inspector.rpym:62
+    old "Size"
+    new "Разрешение"
+
+    # renpy/common/_developer/inspector.rpym:66
+    old "Style"
+    new "Стиль"
+
+    # renpy/common/_developer/inspector.rpym:72
+    old "Location"
+    new "Положение"
+
+    # renpy/common/_developer/inspector.rpym:124
+    old "Inspecting Styles of [displayable_name!q]"
+    new "Инспектирую стили [displayable_name!q]"
+
+    # renpy/common/_developer/inspector.rpym:141
+    old "displayable:"
+    new "элемент:"
+
+    # renpy/common/_developer/inspector.rpym:147
+    old "        (no properties affect the displayable)"
+    new "        (на элемент не влияют никакие параметры)"
+
+    # renpy/common/_developer/inspector.rpym:149
+    old "        (default properties omitted)"
+    new "        (настройки по умолчанию опущены)"
+
+    # renpy/common/_developer/inspector.rpym:187
+    old "<repr() failed>"
+    new "<repr() провален>"
+
+    # renpy/common/00console.rpy:501
+    old "Press <esc> to exit console. Type help for help.\n"
+    new "Нажмите <esc>, чтобы выйти из консоли. Введите help для помощи.\n"
+
+    # renpy/common/00console.rpy:505
+    old "Ren'Py script enabled."
+    new "Скрипт Ren'Py активирован."
+
+    # renpy/common/00console.rpy:507
+    old "Ren'Py script disabled."
+    new "Скрипт Ren'Py деактивирован."
+
+    # renpy/common/00console.rpy:690
+    old "The console is using short representations. To disable this, type 'long', and to re-enable, type 'short'"
+    new "Консоль использует сокращённые представления. Чтобы отключить это, введите 'long', а чтобы включить снова, введите 'short'"
+
+    # renpy/common/00console.rpy:762
+    old "help: show this help\n help <expr>: show signature and documentation of <expr>"
+    new "help: показать эту справку\n help <выражение>: показать подпись и документацию к <выражение>"
+
+    # renpy/common/00console.rpy:786
+    old "Help may display undocumented functions. Please check that the function or\nclass you want to use is documented.\n\n"
+    new "В справке могут отображаться незадокументированные функции. Проверьте,\nчто функция или класс, который вы хотите использовать, задокументирован.\n\n"
+
+    # renpy/common/00console.rpy:795
+    old "commands:\n"
+    new "команды:\n"
+
+    # renpy/common/00console.rpy:805
+    old " <renpy script statement>: run the statement\n"
+    new " <оператор скрипта renpy>: выполнить оператор\n"
+
+    # renpy/common/00console.rpy:807
+    old " <python expression or statement>: run the expression or statement"
+    new " <выражение или оператор python>: выполнить выражение или оператор"
+
+    # renpy/common/00console.rpy:815
+    old "clear: clear the console history"
+    new "clear: очистить историю консоли"
+
+    # renpy/common/00console.rpy:819
+    old "exit: exit the console"
+    new "exit: выход из консоли"
+
+    # renpy/common/00console.rpy:827
+    old "stack: print the return stack"
+    new "stack: вывести стек возврата"
+
+    # renpy/common/00console.rpy:849
+    old "load <slot>: loads the game from slot"
+    new "load <слот>: загрузить игру из выбранного слота"
+
+    # renpy/common/00console.rpy:862
+    old "save <slot>: saves the game in slot"
+    new "save <слот>: сохранить игру в выбранный слот"
+
+    # renpy/common/00console.rpy:873
+    old "reload: reloads the game, refreshing the scripts"
+    new "reload: перезагрузить игру и обновить скрипты"
+
+    # renpy/common/00console.rpy:881
+    old "watch <expression>: watch a python expression\n watch short: makes the representation of traced expressions short (default)\n watch long: makes the representation of traced expressions as is"
+    new "watch <выражение>: наблюдать за выражением python\n watch short: сокращает отображение отслеживаемых выражений (по умолчанию)\n watch long: отображать отслеживаемые выражений как есть"
+
+    # renpy/common/00console.rpy:918
+    old "unwatch <expression>: stop watching an expression"
+    new "unwatch <выражение>: прекратить наблюдать за выражением"
+
+    # renpy/common/00console.rpy:964
+    old "unwatchall: stop watching all expressions"
+    new "unwatchall: прекратить наблюдать за всеми выражениями"
+
+    # renpy/common/00console.rpy:985
+    old "jump <label>: jumps to label"
+    new "jump <label>: прыжок на метку"
+
+    # renpy/common/00console.rpy:1001
+    old "short: Shorten the representation of objects on the console (default)."
+    new "short: сокращённое представление объектов в консоли (по умолчанию)."
+
+    # renpy/common/00console.rpy:1005
+    old "long: Print the full representation of objects on the console."
+    new "long: выводить полное представление объектов в консоли."
+
+    # renpy/common/00console.rpy:1009
+    old "escape: Enables escaping of unicode symbols in unicode strings."
+    new "escape: включить экранирование Unicode символов в строках Unicode."
+
+    # renpy/common/00console.rpy:1013
+    old "unescape: Disables escaping of unicode symbols in unicode strings and print it as is (default)."
+    new "unescape: выключить экранирование Unicode символов в строках Unicode и выводить их как есть (по умолчанию)."
+
